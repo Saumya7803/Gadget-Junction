@@ -720,7 +720,7 @@ Gadget Junction was created with ❤️ by:
 
 - **Saumya Chaurasia** - [Saumya7803](https://github.com/Saumya7803)
 - **LinkedIn:** [saumya-chaurasia-829a76273](https://www.linkedin.com/in/saumya-chaurasia-829a76273)
-- **Email:** [saumyachurasia2020@gmail.com](mailto:saumyachurasia2020@gmail.com).
+- **Email:** [saumyachaurasia2020@gmail.com](mailto:saumyachaurasia2020@gmail.com).
 - **Phone:** 9305452678
 
 ---
@@ -738,3 +738,7 @@ Code By- Saumya Chaurasia
 
 
 
+#   G a d g e t - J u n c t i o n 
+ 
+ #   G a d g e t - J u n c t i o n  
+ 
